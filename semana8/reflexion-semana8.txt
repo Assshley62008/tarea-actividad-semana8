@@ -1,0 +1,14 @@
+¿Por qué la seguridad digital es importante para proteger plataformas tecnológicas
+ue usan comunidades o procesos participativos?
+RESPUESTA: 
+En estas plataformas se manejan datos personales, procesos propios y archivos que deben 
+protegerse para evitar divulgaciones no autorizadas. La exposición de información sensible 
+puede poner en riesgo la privacidad de las personas y la seguridad de toda la comunidad,
+incluyendo ideas y estrategias que podrían ser vulneradas. 
+Además, la divulgación no controlada puede facilitar ataques, fraudes y manipulación,
+afectando la confianza en la plataforma. Por eso, gestionar el buen uso digital, promoviendo
+la seguridad y una cultura social responsable, es crucial para prevenir ataques, fraudes y posibles
+daños que puedan afectar a todos los integrantes. La protección de la información y la educación
+en buenas prácticas son clave para mantener un entorno seguro y confiable.
+Fomentar la responsabilidad digital ayuda a crear una comunidad más fuerte, segura y respetuosa,
+donde todos puedan participar con confianza y protección.

@@ -1,0 +1,4 @@
+- Tener contraseñas de alta seguridad (incluyendo numeros y caracteres especiales 123#+)
+- No compartir las contraseñas, ni datos personales con personas desconocidas o personas 
+que no generan confianza.
+-Actualizar constantemente el software, para evitar hackeos y robo de datos.
